@@ -25,6 +25,6 @@
           android:pathData="M0 0H108V108H0z" />
     </vector>
   </background>
-  <foreground android:drawable="@drawable/icon" />
-  <monochrome android:drawable="@drawable/icon" />
+  <foreground android:drawable="@drawable/brand_logo_launcher" />
+  <monochrome android:drawable="@drawable/brand_logo_launcher" />
 </adaptive-icon>

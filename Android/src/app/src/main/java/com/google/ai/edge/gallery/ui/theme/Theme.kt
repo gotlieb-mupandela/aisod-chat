@@ -161,8 +161,8 @@ val LocalCustomColors: ProvidableCompositionLocal<CustomColors> = staticComposit
 
 val lightCustomColors =
   CustomColors(
-    appTitleGradientColors = listOf(Color(0xFF85B1F8), Color(0xFF3174F1)),
-    tabHeaderBgColor = Color(0xFF3174F1),
+    appTitleGradientColors = listOf(Color(0xFF00D4FF), Color(0xFF0055FF)),
+    tabHeaderBgColor = Color(0xFF0055FF),
     taskCardBgColor = surfaceContainerLowestLight,
     taskBgColors =
       listOf(
@@ -198,14 +198,14 @@ val lightCustomColors =
         Color(0xFFCAA12A),
       ),
     taskIconShapeBgColor = Color.White,
-    homeBottomGradient = listOf(Color(0x00F8F9FF), Color(0xffFFEFC9)),
+    homeBottomGradient = listOf(Color(0x00F8F9FF), Color(0xFFD6F6FF)),
     agentBubbleBgColor = Color(0xFFe9eef6),
-    userBubbleBgColor = Color(0xFF32628D),
-    linkColor = Color(0xFF32628D),
+    userBubbleBgColor = Color(0xFF0047D6),
+    linkColor = Color(0xFF0055FF),
     successColor = Color(0xff3d860b),
     positiveStrokeColor = Color(0xff3d860b),
     negativeStrokeColor = Color(0xffd93025),
-    lassoStrokeColor = Color(0xFF00639B),
+    lassoStrokeColor = Color(0xFF0077A8),
     recordButtonBgColor = Color(0xFFEE675C),
     waveFormBgColor = Color(0xFFaaaaaa),
     modelInfoIconColor = Color(0xFFCCCCCC),
@@ -245,8 +245,8 @@ val lightCustomColors =
 
 val darkCustomColors =
   CustomColors(
-    appTitleGradientColors = listOf(Color(0xFF85B1F8), Color(0xFF3174F1)),
-    tabHeaderBgColor = Color(0xFF3174F1),
+    appTitleGradientColors = listOf(Color(0xFF00D4FF), Color(0xFF0055FF)),
+    tabHeaderBgColor = Color(0xFF0055FF),
     taskCardBgColor = surfaceContainerHighDark,
     taskBgColors =
       listOf(
@@ -282,14 +282,14 @@ val darkCustomColors =
         Color(0xFFCAA12A),
       ),
     taskIconShapeBgColor = Color(0xFF202124),
-    homeBottomGradient = listOf(Color(0x00F8F9FF), Color(0x1AF6AD01)),
+    homeBottomGradient = listOf(Color(0x00F8F9FF), Color(0x1A00D4FF)),
     agentBubbleBgColor = Color(0xFF1b1c1d),
-    userBubbleBgColor = Color(0xFF1f3760),
-    linkColor = Color(0xFF9DCAFC),
+    userBubbleBgColor = Color(0xFF0A2F7A),
+    linkColor = Color(0xFF7AD9FF),
     successColor = Color(0xFFA1CE83),
     positiveStrokeColor = Color(0xff3d860b),
     negativeStrokeColor = Color(0xffd93025),
-    lassoStrokeColor = Color(0xFF00639B),
+    lassoStrokeColor = Color(0xFF0077A8),
     recordButtonBgColor = Color(0xFFEE675C),
     waveFormBgColor = Color(0xFFaaaaaa),
     modelInfoIconColor = Color(0xFFCCCCCC),
